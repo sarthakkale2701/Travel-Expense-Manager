@@ -117,11 +117,6 @@ Update travel expense
 Mileage tracking and fuel calculator
 Mileage tracking
 
-👨‍💻 Developer
-
-Sarthak Kale
-
-GitHub: https://github.com/sarthakkale2701
 
 
 ## 📸 Application Screenshots
@@ -149,3 +144,10 @@ GitHub: https://github.com/sarthakkale2701
 
 ### 8. Mileage Tracking
 ![Mileage](screenshorts/Mileage%20.png)
+
+
+👨‍💻 Developer
+
+Sarthak Kale
+
+GitHub: https://github.com/sarthakkale2701
