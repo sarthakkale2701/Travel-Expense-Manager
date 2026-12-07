@@ -121,26 +121,34 @@ Mileage tracking
 
 ## 📸 Application Screenshots
 
+
 ### 1. Login Page
 ![Login Page](screenshorts/Login%20Page.png)
+
 
 ### 2. Dashboard
 ![Dashboard](screenshorts/Dashboard.png)
 
+
 ### 3. Add New Trip
 ![Add New Trip](screenshorts/Add%20New%20Trip.png)
+
 
 ### 4. View Expenses
 ![View Expenses](screenshorts/View%20Expenses.png)
 
+
 ### 5. Expenses
 ![Expenses](screenshorts/Expencess.png)
+
 
 ### 6. Update Expenses
 ![Update Expenses](screenshorts/Update%20Expencess.png)
 
+
 ### 7. Delete Expenses
 ![Delete Expenses](screenshorts/Delete%20Expenses.png)
+
 
 ### 8. Mileage Tracking
 ![Mileage](screenshorts/Mileage%20.png)
